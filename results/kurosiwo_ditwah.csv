@@ -1,0 +1,6 @@
+method,new_flood_km2,model_permanent_water_km2,agrees_with_worldcover_water,vs_reference_iou,vs_reference_precision,vs_reference_recall
+"TerraFM frozen, flood image only",93.6,55.8,0.069,0.3,0.601,0.375
+"TerraFM fine-tuned, before + flood, difference + both",74.3,420.5,0.579,0.291,0.68,0.337
+"U-Net (scratch), before + flood",113.1,693.6,0.969,0.311,0.552,0.416
+"TerraFM fine-tuned, before + flood, difference + both (no speckle filter or brightness match)",76.9,155.5,0.208,0.272,0.631,0.324
+"Otsu threshold (VV), before vs flood",44.8,,,0.18,0.661,0.198

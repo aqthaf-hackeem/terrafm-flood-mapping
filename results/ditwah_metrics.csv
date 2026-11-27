@@ -1,0 +1,5 @@
+method,analysed_km2,water_before_km2,water_during_km2,new_flood_km2,reference_flood_in_area_km2,vs_reference_iou,vs_reference_precision,vs_reference_recall
+TerraFM (radar),2761,270.1,565.0,88.9,149.9,0.279,0.585,0.347
+"TerraFM (radar+optical, run without optical)",2761,659.6,717.1,73.3,149.9,0.264,0.636,0.311
+U-Net (radar),2761,33.5,301.2,59.0,149.9,0.222,0.643,0.253
+Otsu threshold (VV),2761,710.3,734.4,56.0,149.9,0.179,0.559,0.209

@@ -1,0 +1,52 @@
+{
+ "data_dir": "/tmp/flood_s1",
+ "out_dir": "/kaggle/working/outputs_kurosiwo",
+ "flood_url": "https://huggingface.co/datasets/wangyi111/Copernicus-Bench/resolve/9d252acd3aa0e3da3128e05c6f028647f0e48e5f/l3_flood_s1/flood_s1.zip",
+ "flood_sha256": "aecaa4437dcc6575900531d7ade8752c1883d721782020d188b9d1df626762fd",
+ "crop": 224,
+ "batch_size": 16,
+ "eval_every": 3,
+ "epochs": {
+  "unet": 50,
+  "frozen": 30,
+  "finetune": 12
+ },
+ "lr": {
+  "unet": 0.001,
+  "frozen": 0.0003,
+  "finetune_decoder": 0.0003,
+  "finetune_encoder": 2e-05
+ },
+ "weight_decay": 0.05,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "finetune_seeds": [
+  0
+ ],
+ "terrafm_repo": "https://github.com/mbzuai-oryx/TerraFM.git",
+ "terrafm_commit": "e245c347ab1ef94e8d14b40dcd5f12d310b03f32",
+ "hf_repo": "MBZUAI/TerraFM",
+ "num_workers": 2,
+ "bbox": [
+  79.82,
+  6.45,
+  80.4,
+  7.15
+ ],
+ "crs": "EPSG:32644",
+ "resolution": 10,
+ "pre_window": "2025-11-01/2025-11-24",
+ "post_window": "2025-11-26/2025-12-08",
+ "hand_max_m": 15.0,
+ "hand_stream_cells": 1000,
+ "tile_stride": 192,
+ "enl": 4.4,
+ "units": "linear",
+ "land_median_db": [
+  -9.822076797485352,
+  -16.24360466003418
+ ]
+}

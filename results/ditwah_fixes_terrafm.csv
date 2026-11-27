@@ -1,0 +1,4 @@
+setting,analysed_km2,water_before_km2,water_during_km2,new_flood_km2,reference_flood_in_area_km2,vs_reference_iou,vs_reference_precision,vs_reference_recall
+"Version 1: slope ≤ 5°, no sea mask, no dB shift",2105,181.9,358.8,207.7,110.1,0.154,0.204,0.384
++ HAND and WorldCover masks,2761,195.1,391.7,85.7,149.9,0.276,0.595,0.34
++ 1 dB shift to sigma0 level (final),2761,270.1,565.0,88.9,149.9,0.279,0.585,0.347

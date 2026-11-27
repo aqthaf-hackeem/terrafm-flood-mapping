@@ -1,0 +1,18 @@
+# Tested on the Kaggle GPU image (November 2026). The notebooks install anything missing themselves.
+torch>=2.1
+segmentation-models-pytorch
+huggingface_hub
+safetensors
+numpy
+pandas
+matplotlib
+requests
+rasterio
+scipy
+scikit-image
+shapely
+geopandas
+pystac-client
+planetary-computer
+odc-stac
+pysheds
