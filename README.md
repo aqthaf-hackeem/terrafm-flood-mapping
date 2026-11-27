@@ -113,6 +113,3 @@ like.
 **Zafar Aqthaf** · Graduate Research Assistant, Department of Civil Engineering, University of Moratuwa, Sri Lanka ·
 [Google Scholar](https://scholar.google.com/citations?user=T3iXfpgAAAAJ) ·
 [LinkedIn](https://www.linkedin.com/in/aqthafhackeem) · [ORCID](https://orcid.org/0009-0001-4044-2896)
-
-My background is physics-informed deep learning for streamflow and flood prediction; this project is my first
-step into computer vision for Earth observation.
